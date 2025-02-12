@@ -3,7 +3,7 @@
 In this Wiki I explain my thought process and motivation behind each page of the report and the EDA process.
 
 ### Step 1. Import Data
-<div style="text-align: center"><img src="images\import.png" width=80%></img></div>
+<div style="text-align: center"><img src="../images\import.png" width=80%></img></div>
 
 To simulate a real-world scenario, I imported data from a variety of data sources, including an Azure SQL DB, an Azure Blob Storage account, and web-hosted .csv files. I then performed data cleaning by removing irrelevant columns, splitting datetime details, concatenating other columns, maintaining data consistency and tidy naming conventions.
 
