@@ -33,7 +33,7 @@ I also began work on the navigation bar on the left of every page, in this case 
 
 ### Step 6. Stores Map
 [[https://github.com/kiprenzo/data-analytics-power-bi-report893/blob/main/images/stores_map.gif]]
-Here, I set up a map visual showing us the various stores of the organization and their Profit Year-to-Date. This page also allows drilling-through individual stores to see them in extended detail, as well as a hover-tooltip to quickly see how the store is doing in regards to year-on-year targets, all calculated within the report.
+Here, I set up a map visual showing us the various stores of the organization and their Profit Year-to-Date. This page also allows drilling-through individual stores to see them in extended detail7, as well as a hover-tooltip to quickly see how the store is doing in regards to year-on-year targets, all calculated within the report.
 
 ### Step 7. Navigation Bar
 [[https://github.com/kiprenzo/data-analytics-power-bi-report893/blob/main/images/nav_bar.gif]]
